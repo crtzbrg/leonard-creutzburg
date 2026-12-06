@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Abschnitte ---------- */
 
-main { padding-bottom: 110px; }
+main.container { padding-bottom: 110px; }
 
 section { padding-top: 70px; }
 
@@ -246,6 +246,7 @@ section { padding-top: 70px; }
   .nav { gap: 2px 18px; }
   .nav a { font-size: 17px; }
   section { padding-top: 50px; }
+  main.container { padding-bottom: 70px; }
   .zitat { padding: 26px 24px; }
   .spalten, .kontakt { grid-template-columns: 1fr; gap: 26px; }
   .buch { grid-template-columns: 90px 1fr; gap: 16px; }
