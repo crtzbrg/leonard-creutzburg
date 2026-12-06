@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Abschnitte ---------- */
 
-main { padding-bottom: 60px; }
+main { padding-bottom: 110px; }
 
 section { padding-top: 70px; }
 
@@ -156,7 +156,7 @@ section { padding-top: 70px; }
 
 .kontakt .untertitel { font-size: 18px; }
 
-.kontakt p { margin: 0; font-weight: 500; }
+.kontakt p { margin: 0; }
 
 .social { display: flex; gap: 12px; margin-top: 4px; }
 
