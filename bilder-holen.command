@@ -13,5 +13,5 @@ hole () {
 
 echo "Lade Bilder …"
 hole portrait.jpg                 f946e9_a0cec1251127472a9558f7318c4d0209~mv2.jpg
-hole buch-wege-zur-suffizienz.webp 649fd2_4b371131f5184dbd9e3d917269ecffb6~mv2.webp
+hole buch-wege-zur-suffizienz.jpg 649fd2_4b371131f5184dbd9e3d917269ecffb6~mv2.webp
 echo "Fertig. Die Bilder liegen im Ordner «bilder»."
